@@ -1,0 +1,30 @@
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# Temporary and backup files
+*.tmp
+*.temp
+*~
+
+# Build output
+bin/
+obj/
+dist/
+build/
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
